@@ -4,7 +4,7 @@ El enfoque de la actividad es poner en practica sus conocimientos básicos adqui
 Los pasos de la actividad son :
 1. Ingrese al siguiente enlace [Actividad 1](https://colab.research.google.com/drive/1RdildFqamLXOq7W_M4BKFP-dsldISp8V)
 2. Descargue el archivo ipynb
-3. Cargarlo en su plataforma : Google Colab, Jupyter Notebook, en su pc.
+3. Cargarlo en su plataforma : Google Colab, Azure Notebook, en su pc.
 4. Disfrute!
 
 
